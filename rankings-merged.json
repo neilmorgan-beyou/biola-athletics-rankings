@@ -14196,6 +14196,23 @@
   },
   {
    "sport": "Men's Swimming & Diving",
+   "season": "2026-27",
+   "era": "NCAA DII",
+   "poll": "Swimcloud Dual Meet Rankings",
+   "scope": "national",
+   "region": null,
+   "week": "As of Nov. 29, 2026",
+   "date": "2026-11-29",
+   "rank": 31,
+   "points": null,
+   "record_at_time": null,
+   "source_url": "https://www.swimcloud.com/team/384/rankings/?page=1&event_course=Y&gender=M&rank_type=D&season=30",
+   "confidence": "primary",
+   "cite_label": "Swimcloud",
+   "notes": "Swimcloud Dual Meet Rankings as of 2026-11-29 (Division 2). Swimcloud updates live after each meet and keeps no in-season snapshots, so this is the rank on the read date."
+  },
+  {
+   "sport": "Men's Swimming & Diving",
    "season": "2025-26",
    "era": "NCAA DII",
    "poll": "Swimcloud Dual Meet Rankings",
@@ -14644,6 +14661,23 @@
    "confidence": "primary",
    "cite_label": "Swimcloud",
    "notes": "Swimcloud Dual Meet Rankings as of 2026-11-17 (Division 2). Swimcloud updates live after each meet and keeps no in-season snapshots, so this is the rank on the read date."
+  },
+  {
+   "sport": "Women's Swimming & Diving",
+   "season": "2026-27",
+   "era": "NCAA DII",
+   "poll": "Swimcloud Dual Meet Rankings",
+   "scope": "national",
+   "region": null,
+   "week": "As of Nov. 29, 2026",
+   "date": "2026-11-29",
+   "rank": 28,
+   "points": null,
+   "record_at_time": null,
+   "source_url": "https://www.swimcloud.com/team/384/rankings/?page=1&event_course=Y&gender=F&rank_type=D&season=30",
+   "confidence": "primary",
+   "cite_label": "Swimcloud",
+   "notes": "Swimcloud Dual Meet Rankings as of 2026-11-29 (Division 2). Swimcloud updates live after each meet and keeps no in-season snapshots, so this is the rank on the read date."
   },
   {
    "sport": "Women's Swimming & Diving",
@@ -23541,7 +23575,7 @@
    "scope": "national",
    "era": "NCAA DII",
    "preseason": null,
-   "peak": 35,
+   "peak": 31,
    "final": null,
    "source_url": "https://www.swimcloud.com/team/384/rankings/?page=1&event_course=Y&gender=M&rank_type=D&season=30"
   },

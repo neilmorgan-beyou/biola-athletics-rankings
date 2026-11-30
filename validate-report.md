@@ -5,4 +5,4 @@ Result: **PASS**
 ## Notes
 
 - Verified games: 1948 (baseline 1948).
-- Ranking rows: 1334 (+1 vs baseline).
+- Ranking rows: 1336 (+2 vs baseline).
