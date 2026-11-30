@@ -72,71 +72,71 @@
    "award": "NAIA Directors' Cup",
    "body": "NAIA",
    "season": "1998-99",
-   "status": "no data found",
-   "place": null,
-   "tied": false,
-   "points": null,
-   "schools_scored": null,
+   "status": "placed",
+   "place": 28,
+   "tied": true,
+   "points": 180,
+   "schools_scored": 234,
    "interim": false,
-   "source_url": "https://nacda.com/sports/2018/7/19/scoring-update-for-the-naia-june-15-1999.aspx?id=1367",
+   "source_url": "https://web.archive.org/web/20030213033338/http://graphics.fansonly.com:80/confs/nacda/graphics/9899NFinal.PDF",
    "confidence": "primary",
-   "notes": "Sears Directors' Cup. The NACDA archive has only the winner's press release (334 eligible, 234 scored); Biola is not in the top 5 it names. The full standings were only on the old nacda.com site. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred."
+   "notes": "Sears Directors' Cup. Final standings PDF linked from NACDA's release ('Go to Standings'), read from the Wayback Machine 2026-11-29: header '1998-99 NAIA Final Sears Directors' Cup Standings, As of 4/26/2001'. Biola (Cal.) and California Baptist both print 28th with 180 points (no 'T' printed). The winner's press release (https://nacda.com/sports/2018/7/19/scoring-update-for-the-naia-june-15-1999.aspx?id=1367) prints 334 eligible, 234 scored. Independently re-read and confirmed by a second review."
   },
   {
    "award": "NAIA Directors' Cup",
    "body": "NAIA",
    "season": "1999-2000",
-   "status": "no data found",
-   "place": null,
+   "status": "placed",
+   "place": 18,
    "tied": false,
-   "points": null,
-   "schools_scored": null,
+   "points": 349.5,
+   "schools_scored": 234,
    "interim": false,
-   "source_url": "https://nacda.com/sports/2018/7/19/scoring-update-for-the-naia-june-13-2000.aspx?id=1370",
+   "source_url": "https://web.archive.org/web/20030109060823/http://graphics.fansonly.com:80/confs/nacda/graphics/9900NFinal.PDF",
    "confidence": "primary",
-   "notes": "Sears Directors' Cup. Press release only (333 eligible, 234 scored); Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred."
+   "notes": "Sears Directors' Cup. Final standings PDF linked from NACDA's release ('Go to Standings'), read from the Wayback Machine 2026-11-29: header '1999-2000 NAIA Final Sears Directors' Cup Standings, As of 4/26/2001'. The winner's press release (https://nacda.com/sports/2018/7/19/scoring-update-for-the-naia-june-13-2000.aspx?id=1370) prints 333 eligible, 234 scored. Independently re-read and confirmed by a second review."
   },
   {
    "award": "NAIA Directors' Cup",
    "body": "NAIA",
    "season": "2000-01",
-   "status": "no data found",
-   "place": null,
+   "status": "placed",
+   "place": 20,
    "tied": false,
-   "points": null,
-   "schools_scored": null,
+   "points": 328.5,
+   "schools_scored": 239,
    "interim": false,
-   "source_url": "https://nacda.com/sports/2018/7/19/scoring-update-for-naia-june-12-2001.aspx?id=1373",
+   "source_url": "https://web.archive.org/web/20010819025347/http://graphics.fansonly.com:80/confs/nacda/graphics/0001NAIAFinal.PDF",
    "confidence": "primary",
-   "notes": "Sears Directors' Cup. Press release only (335 eligible, 239 scored); Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred."
+   "notes": "Sears Directors' Cup. Final standings PDF linked from NACDA's release ('Go to Standings'), read from the Wayback Machine 2026-11-29: header '2000-01 NAIA Final Sears Directors' Cup Spring Standings, As of 6/12/01'. 'Spring Standings' in the header is the cumulative all-sport final (file named Final). The winner's press release (https://nacda.com/sports/2018/7/19/scoring-update-for-naia-june-12-2001.aspx?id=1373) prints 335 eligible, 239 scored. Independently re-read and confirmed by a second review."
   },
   {
    "award": "NAIA Directors' Cup",
    "body": "NAIA",
    "season": "2001-02",
-   "status": "no data found",
-   "place": null,
+   "status": "placed",
+   "place": 80,
    "tied": false,
-   "points": null,
-   "schools_scored": null,
+   "points": 165,
+   "schools_scored": 245,
    "interim": false,
-   "source_url": "https://nacda.com/sports/2018/7/19/naia-scoring-update.aspx?id=1376",
+   "source_url": "https://web.archive.org/web/20030102061846/http://graphics.fansonly.com:80/confs/nacda/graphics/0102NAIAFinalStandings.PDF",
    "confidence": "primary",
-   "notes": "Sears Directors' Cup. Press release only (310 eligible, 245 scored); Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred."
+   "notes": "Sears Directors' Cup. Final standings PDF linked from NACDA's release ('Go to Standings'), read from the Wayback Machine 2026-11-29: header '2001-02 NAIA Final Sears Directors' Cup Spring Standings, As 6/18/2002'. Cites the Nov. 2002 corrected copy; the June 2002 capture (20020702180317) had Oklahoma City 1st with 771, corrected to Lindenwood 1st as in NACDA's release. Biola is 80th with 165 in both. 79th Siena Heights 166, 81st South Dakota Tech 164.5. The winner's press release (https://nacda.com/sports/2018/7/19/naia-scoring-update.aspx?id=1376) prints 310 eligible, 245 scored. Independently re-read and confirmed by a second review."
   },
   {
    "award": "NAIA Directors' Cup",
    "body": "NAIA",
    "season": "2002-03",
-   "status": "no data found",
-   "place": null,
+   "status": "placed",
+   "place": 43,
    "tied": false,
-   "points": null,
-   "schools_scored": null,
+   "points": 293,
+   "schools_scored": 246,
    "interim": false,
-   "source_url": "https://nacda.com/sports/2018/7/17/directorscup-current-naia-final-naia-0203-final-html.aspx",
+   "source_url": "https://web.archive.org/web/20031116212306/http://graphics.fansonly.com:80/confs/nacda/graphics/0203NAIAFinalStandings.pdf",
    "confidence": "primary",
-   "notes": "NACDA Directors' Cup. Press release only (315 eligible, 246 scored); Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred."
+   "notes": "NACDA Directors' Cup. Final standings PDF linked from NACDA's release ('Go to Standings'), read from the Wayback Machine 2026-11-29: header '2002-03 NACDA Directors' Cup NAIA Final Standings, As of 6/13/2003'. The winner's press release (https://nacda.com/sports/2018/7/17/directorscup-current-naia-final-naia-0203-final-html.aspx) prints 315 eligible, 246 scored. Independently re-read and confirmed by a second review."
   },
   {
    "award": "NAIA Directors' Cup",
@@ -150,7 +150,7 @@
    "interim": false,
    "source_url": "https://nacda.com/news/2004/6/11/Simon_Fraser_University_Captures_Its_Sixth_United_States_Sports_Academy_Directors_Cup.aspx",
    "confidence": "primary",
-   "notes": "U.S. Sports Academy Directors' Cup. Press release only (300 eligible, 236 scored); Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred."
+   "notes": "U.S. Sports Academy Directors' Cup. Press release only (300 eligible, 236 scored); Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred. 2026-11-29: the release's final-standings PDF was never captured by the Wayback Machine (only a redirect or a wrapper page)."
   },
   {
    "award": "NAIA Directors' Cup",
@@ -164,7 +164,7 @@
    "interim": false,
    "source_url": "https://nacda.com/news/2005/6/15/Azusa_Pacific_University_Wins_Its_First_Sports_Academy_Directors_Cup.aspx",
    "confidence": "primary",
-   "notes": "U.S. Sports Academy Directors' Cup. Press release only; Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred."
+   "notes": "U.S. Sports Academy Directors' Cup. Press release only; Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred. Found 2026-11-29: the FALL interim file (NFinalFallStand.pdf, Wayback 20050305205049, header '2004-05 Academy Directors' Cup NAIA Final Fall Standings As of 12/30/04') has Biola 30th with 95 (same as Bethel (Tenn.)); the season-final PDF was never captured."
   },
   {
    "award": "NAIA Directors' Cup",
@@ -178,7 +178,7 @@
    "interim": false,
    "source_url": "https://nacda.com/news/2006/6/19/Azusa_Pacific_University_Repeats_As_U_S_Sports_Academy_Directors_Cup_Champion.aspx",
    "confidence": "primary",
-   "notes": "U.S. Sports Academy Directors' Cup. Press release only; Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred."
+   "notes": "U.S. Sports Academy Directors' Cup. Press release only; Biola is not in the named top 5. Biola news counts (10 top-20 and 18 top-50 finishes through 2016-17) mean some of these years were top-50 and probably 2-3 were top-20, but which years is unknown. Nothing was inferred. 2026-11-29: the release's final-standings PDF was never captured by the Wayback Machine (only a redirect or a wrapper page)."
   },
   {
    "award": "NAIA Directors' Cup",
@@ -504,7 +504,7 @@
   }
  ],
  "gaps": [
-  "NAIA 1998-99 through 2005-06 (8 seasons): the NACDA archive keeps only the winner's press releases, which name the top 5. The full standings were on the old nacda.com site, and web.archive.org was 'Temporarily Offline' (CDX API and pages) during this research. Next step: retry Wayback for old nacda.com Directors' Cup pages, or check Biola media guides and The Chimes archives.",
+  "NAIA 2003-04 through 2005-06 (3 seasons; 1998-99 to 2002-03 found 2026-11-29 in Wayback copies of the final-standings PDFs): the NACDA archive keeps only the winner's press releases, which name the top 5. The full standings were on the old nacda.com site, and web.archive.org was 'Temporarily Offline' (CDX API and pages) during this research. Next step: retry Wayback for old nacda.com Directors' Cup pages, or check Biola media guides and The Chimes archives.",
   "Biola news counts suggest 2-3 top-20 finishes and about 6 top-50 finishes fall within 1998-99 to 2005-06, but the 2016 and 2017 stories disagree on the count (the 2016 story calls 2015-16 the '8th top-20', and the 2017 story calls 2016-17 the '10th'). A 2009 search snippet says 16th in 2008-09 was Biola's best since 1995-96. That would put any earlier top-20 finishes at 17th-20th. Not verified.",
   "NCAA DII 2019-20 and 2020-21: no final standings exist because of COVID-19. Only the 2019-20 fall interim is recorded.",
   "NCCAA Presidential Award 2017-18 and 2018-19: final standings with Biola's place not found (only interim leads plus the names of the winners and runners-up). The date Biola's NCCAA membership ended was not verified.",

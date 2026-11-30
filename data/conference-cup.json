@@ -281,14 +281,14 @@
    "conference": "GSAC",
    "kind": "athletic",
    "season": "2011-12",
-   "status": "no data found",
-   "place": null,
+   "status": "placed",
+   "place": 2,
    "tied": false,
-   "points": null,
-   "schools": null,
-   "source_url": "https://presidiosports.com/2013/05/westmont-gains-first-gsac-all-sports-award-in-20-years",
-   "confidence": "secondary",
-   "notes": "Award existed: Azusa Pacific won it the 18 straight years before leaving after 2011-12 (Westmont's previous win was 1993-94), so Biola did not win. Biola's finish not found; gsacsports.org has no archive and Wayback was offline during research."
+   "points": 7.81,
+   "schools": 10,
+   "source_url": "https://web.archive.org/web/20121026151436/http://gsacsports.org/f/All_Sports_Award.php",
+   "confidence": "primary",
+   "notes": "Average points per sport (10 for a conference title, 9 for 2nd, etc., over 13 sports). GSAC's page 'All Sports Award Standings 2011-12' ('The final standings are listed below'; 'The 2011-12 champion was Azusa Pacific'): 1 Azusa Pacific 9.85, 2 Biola 7.81, 3 Westmont 7.42, 4 Concordia 7.38, 5 Fresno Pacific 7.33, 6 Vanguard 7.04, 7 Point Loma 6.96, 8 The Master's 6.00, 9 San Diego Christian 3.93, 10 Hope International 3.50. Read 2026-11-29 and confirmed by a second review."
   },
   {
    "award": "GSAC All-Sports Award",
@@ -302,7 +302,7 @@
    "schools": 8,
    "source_url": "https://presidiosports.com/2013/05/westmont-gains-first-gsac-all-sports-award-in-20-years",
    "confidence": "secondary",
-   "notes": "Average points per sport. Westmont won with 7.21. The 8 schools listed: Westmont, Concordia, Vanguard, The Master's, Biola, Hope Intl, San Diego Christian, Arizona Christian. The 2014 Biola story confirms Biola was 5th the previous season."
+   "notes": "Average points per sport. Westmont won with 7.21. The 8 schools listed: Westmont, Concordia, Vanguard, The Master's, Biola, Hope Intl, San Diego Christian, Arizona Christian. The 2014 Biola story confirms Biola was 5th the previous season. GSAC's own final table (https://web.archive.org/web/20130718201836/http://www.gsacsports.org:80/f/GSAC_All_Sports_Award_presented_by_Dukes.php, 'Standings 2012-13') agrees: Biola 5th, 76.5 total points over 13 sports, 5.88 average."
   },
   {
    "award": "GSAC All-Sports Award",
@@ -614,7 +614,7 @@
   }
  ],
  "gaps": [
-  "GSAC 1994-95 through 2011-12 (18 seasons): award existed (Azusa Pacific won every year), but Biola's finish was not found. gsacsports.org has no archive or history page, and web.archive.org was 'Temporarily Offline' during this research (the CDX API returned 503). Retry Wayback for gsacsports.org, plus Biola Chimes and the Biola Magazine archives.",
+  "GSAC 1994-95 through 2010-11 (17 seasons; 2011-12 found 2026-11-29): award existed (Azusa Pacific won every year), but Biola's finish was not found. gsacsports.org has no archive or history page, and web.archive.org was 'Temporarily Offline' during this research (the CDX API returned 503). Retry Wayback for gsacsports.org, plus Biola Chimes and the Biola Magazine archives.",
   "GSAC 2015-16: 2nd place is known only from the 2017 Biola story; no points or school count found.",
   "PacWest 2017-18: school count not confirmed (the PacWest release was not found).",
   "The 2017 Biola story says 2nd 'ties Biola's best-ever All-Sports Award finish.' The earlier 2nd could be 2015-16 or a pre-2012 year; not resolved.",
