@@ -29,6 +29,12 @@ Read `SPEC-poll-archive.md` first. The standing rules:
    - Volleyball: AVCA NCAA DII Coaches Top 25 (avca.org)
    - Soccer: United Soccer Coaches NCAA DII national Top 25 (unitedsoccercoaches.org)
    - Basketball: NABC DII Coaches Poll (men), WBCA DII Coaches Poll (women)
+     NABC men's poll: read https://campus.mst.edu/athleticsarchives/hoops/d2basketball/fr-bbpoll.htm
+     (a frame inside bbpoll.htm; curl reads it; header "NABC Coaches Poll (<weekday>, <date> -- Regular
+     Season Poll #<n>)", Top 25 with points + "Others receiving votes"). It shows ONLY the current poll and
+     is replaced each Tuesday, so archive it on every run in which its date is not yet in the file
+     (week = "Week <n>", source_url = the bbpoll.htm page). Per-release PDFs (athleticarchives/Polls/NABC
+     Rankings-<Mon><dd><yyyy>.pdf) existed through 2025-26 but not for 2026-27; use one if it appears.
    - Baseball: NCBWA NCAA DII poll; Softball: NFCA NCAA DII Top 25 (nfca.org)
    - Tennis: ITA NCAA DII team rankings (wearecollegetennis.com)
    - Water polo: CWPA / ACWPC national varsity poll (collegiatewaterpolo.org)

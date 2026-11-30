@@ -150661,6 +150661,280 @@
     "added from NAIA week-by-week PDF https://www.naia.org/wp-content/uploads/2026/07/MBB_Week-by-Week_Polls.pdf",
     "ranks only (the PDF prints no points, first-place votes or receiving votes); team names are the PDF's short forms; week label = column order in the PDF (column printed '1999-11-09')"
    ]
+  },
+  {
+   "poll_id": "nabc-dii-2026-27-2026-11-24",
+   "poll": "NABC NCAA Division II Coaches' Poll",
+   "division": "NCAA DII",
+   "season": "2026-27",
+   "week": "Week 2",
+   "release_date": "2026-11-24",
+   "release_date_basis": "date printed in poll header",
+   "postseason_final": false,
+   "size": 25,
+   "complete": true,
+   "source_url": "https://campus.mst.edu/athleticsarchives/hoops/d2basketball/bbpoll.htm",
+   "confidence": "primary",
+   "source_note": "NABC poll as posted on Missouri S&T athletics' Division II basketball page (frame fr-bbpoll.htm), the NABC Division II poll administrator; headed 'NABC Coaches Poll (Tuesday, November 24, 2026 -- Regular Season Poll #2)', records through games of Sunday, Nov. 22. That page shows only the current poll; no per-release PDF was posted for 2026-27 (NABC Rankings-Nov242026.pdf 404s, 2026-11-29).",
+   "notes": [
+    "Read 2026-11-29. Biola not ranked or receiving votes. Dropped out: Lake Superior State (20), Florida Southern (21), Lincoln Memorial (25).",
+    "2026-27 preseason (Oct. 27) and Regular Season Poll #1 (Nov. 17) not archived: no full copy found (S&T page shows only the current poll; no Wayback capture)."
+   ],
+   "teams": [
+    {
+     "rank": 1,
+     "tied": false,
+     "team_raw": "Gannon (Pa.)",
+     "points": 400,
+     "first_place_votes": 16
+    },
+    {
+     "rank": 2,
+     "tied": false,
+     "team_raw": "Cal State East Bay",
+     "points": 383
+    },
+    {
+     "rank": 3,
+     "tied": false,
+     "team_raw": "DBU (Texas)",
+     "points": 351
+    },
+    {
+     "rank": 4,
+     "tied": false,
+     "team_raw": "Washburn (Kan.)",
+     "points": 337
+    },
+    {
+     "rank": 5,
+     "tied": false,
+     "team_raw": "Nova Southeastern (Fla.)",
+     "points": 319
+    },
+    {
+     "rank": 6,
+     "tied": false,
+     "team_raw": "West Alabama",
+     "points": 303
+    },
+    {
+     "rank": 7,
+     "tied": false,
+     "team_raw": "Alabama Huntsville",
+     "points": 297
+    },
+    {
+     "rank": 8,
+     "tied": false,
+     "team_raw": "West Liberty (W.Va.)",
+     "points": 279
+    },
+    {
+     "rank": 9,
+     "tied": false,
+     "team_raw": "Walsh (Ohio)",
+     "points": 266
+    },
+    {
+     "rank": 10,
+     "tied": false,
+     "team_raw": "Eastern New Mexico",
+     "points": 250
+    },
+    {
+     "rank": 11,
+     "tied": false,
+     "team_raw": "Oklahoma Baptist",
+     "points": 233
+    },
+    {
+     "rank": 12,
+     "tied": false,
+     "team_raw": "Fairmont State (W.Va.)",
+     "points": 227
+    },
+    {
+     "rank": 13,
+     "tied": false,
+     "team_raw": "Lenoir-Rhyne (N.C.)",
+     "points": 192
+    },
+    {
+     "rank": 14,
+     "tied": false,
+     "team_raw": "Minnesota State",
+     "points": 177
+    },
+    {
+     "rank": 15,
+     "tied": false,
+     "team_raw": "Saint Michael's (Vt.)",
+     "points": 156
+    },
+    {
+     "rank": 16,
+     "tied": false,
+     "team_raw": "Saint Martin's (Wash.)",
+     "points": 155
+    },
+    {
+     "rank": 17,
+     "tied": false,
+     "team_raw": "West Texas A&M",
+     "points": 129
+    },
+    {
+     "rank": 18,
+     "tied": false,
+     "team_raw": "Columbus State (Ga.)",
+     "points": 122
+    },
+    {
+     "rank": 19,
+     "tied": false,
+     "team_raw": "Cal State San Bernardino",
+     "points": 73
+    },
+    {
+     "rank": 20,
+     "tied": false,
+     "team_raw": "Point Loma (Calif.)",
+     "points": 66
+    },
+    {
+     "rank": 21,
+     "tied": false,
+     "team_raw": "Missouri Western",
+     "points": 54
+    },
+    {
+     "rank": 22,
+     "tied": false,
+     "team_raw": "Trevecca Nazarene (Tenn.)",
+     "points": 53
+    },
+    {
+     "rank": 23,
+     "tied": false,
+     "team_raw": "Black Hills State (S.D.)",
+     "points": 40
+    },
+    {
+     "rank": 24,
+     "tied": false,
+     "team_raw": "St. Cloud State (Minn.)",
+     "points": 33
+    },
+    {
+     "rank": 25,
+     "tied": false,
+     "team_raw": "Michigan Tech",
+     "points": 31
+    }
+   ],
+   "receiving_votes": [
+    {
+     "team_raw": "Colorado School of Mines",
+     "points": 28
+    },
+    {
+     "team_raw": "CSU Pueblo (Colo.)",
+     "points": 28
+    },
+    {
+     "team_raw": "Hillsdale (Mich.)",
+     "points": 26
+    },
+    {
+     "team_raw": "West Chester (Pa.)",
+     "points": 24
+    },
+    {
+     "team_raw": "Virginia State",
+     "points": 23
+    },
+    {
+     "team_raw": "Charleston (W.Va.)",
+     "points": 18
+    },
+    {
+     "team_raw": "Kentucky Wesleyan",
+     "points": 18
+    },
+    {
+     "team_raw": "Catawba (N.C.)",
+     "points": 12
+    },
+    {
+     "team_raw": "Pittsburg State (Kan.)",
+     "points": 12
+    },
+    {
+     "team_raw": "Southern New Hampshire",
+     "points": 11
+    },
+    {
+     "team_raw": "Missouri Southern",
+     "points": 10
+    },
+    {
+     "team_raw": "Augusta (Ga.)",
+     "points": 8
+    },
+    {
+     "team_raw": "Findlay (Ohio)",
+     "points": 7
+    },
+    {
+     "team_raw": "North Georgia",
+     "points": 7
+    },
+    {
+     "team_raw": "Lander (S.C.)",
+     "points": 6
+    },
+    {
+     "team_raw": "Northern State (S.D.)",
+     "points": 6
+    },
+    {
+     "team_raw": "Cedarville (Ohio)",
+     "points": 5
+    },
+    {
+     "team_raw": "Arkansas Fort Smith",
+     "points": 4
+    },
+    {
+     "team_raw": "Assumption (Mass.)",
+     "points": 4
+    },
+    {
+     "team_raw": "Indiana (Pa.)",
+     "points": 4
+    },
+    {
+     "team_raw": "Lincoln Memorial (Tenn.)",
+     "points": 4
+    },
+    {
+     "team_raw": "Lynn (Fla.)",
+     "points": 4
+    },
+    {
+     "team_raw": "Ouachita Baptist (Ark.)",
+     "points": 3
+    },
+    {
+     "team_raw": "Valdosta State (Ga.)",
+     "points": 2
+    },
+    {
+     "team_raw": "Jefferson (Pa.)",
+     "points": 1
+    }
+   ]
   }
  ],
  "gaps": [
