@@ -185088,6 +185088,228 @@
     "12 teams mentioned on only one ballot for a total of 58 combined points (not named in the source)",
     "added by hand 2026-11-25 (Neil: pull it from the WBCA email)"
    ]
+  },
+  {
+   "poll_id": "wbca-dii-2026-27-2026-12-01",
+   "poll": "WBCA NCAA Division II Coaches' Top 25 Poll",
+   "division": "NCAA DII",
+   "season": "2026-27",
+   "week": "Week 3",
+   "release_date": "2026-12-01",
+   "release_date_basis": "date printed in poll document",
+   "postseason_final": false,
+   "size": 25,
+   "complete": true,
+   "source_url": "https://wbca.org/wp-content/uploads/2026/12/03-120126-d2-poll.pdf",
+   "confidence": "primary",
+   "teams": [
+    {
+     "rank": 1,
+     "tied": false,
+     "team_raw": "Grand Valley State",
+     "points": 575,
+     "first_place_votes": 23
+    },
+    {
+     "rank": 2,
+     "tied": false,
+     "team_raw": "Colorado Mesa",
+     "points": 550
+    },
+    {
+     "rank": 3,
+     "tied": false,
+     "team_raw": "Cal Poly Pomona",
+     "points": 516
+    },
+    {
+     "rank": 4,
+     "tied": false,
+     "team_raw": "Winston-Salem State",
+     "points": 478
+    },
+    {
+     "rank": 5,
+     "tied": false,
+     "team_raw": "Minnesota Duluth",
+     "points": 461
+    },
+    {
+     "rank": 6,
+     "tied": true,
+     "team_raw": "Fort Hays State",
+     "points": 436
+    },
+    {
+     "rank": 6,
+     "tied": true,
+     "team_raw": "Gannon",
+     "points": 436
+    },
+    {
+     "rank": 8,
+     "tied": false,
+     "team_raw": "Fairmont State",
+     "points": 378
+    },
+    {
+     "rank": 9,
+     "tied": false,
+     "team_raw": "Lenoir-Rhyne",
+     "points": 348
+    },
+    {
+     "rank": 10,
+     "tied": false,
+     "team_raw": "Western Washington",
+     "points": 327
+    },
+    {
+     "rank": 11,
+     "tied": false,
+     "team_raw": "Carson-Newman",
+     "points": 326
+    },
+    {
+     "rank": 12,
+     "tied": false,
+     "team_raw": "Embry-Riddle",
+     "points": 302
+    },
+    {
+     "rank": 13,
+     "tied": false,
+     "team_raw": "Holy Family",
+     "points": 276
+    },
+    {
+     "rank": 14,
+     "tied": false,
+     "team_raw": "Augusta",
+     "points": 248
+    },
+    {
+     "rank": 15,
+     "tied": false,
+     "team_raw": "Columbus State",
+     "points": 187
+    },
+    {
+     "rank": 16,
+     "tied": false,
+     "team_raw": "Alabama-Huntsville",
+     "points": 181
+    },
+    {
+     "rank": 17,
+     "tied": false,
+     "team_raw": "Bentley",
+     "points": 165
+    },
+    {
+     "rank": 18,
+     "tied": false,
+     "team_raw": "Tampa",
+     "points": 158
+    },
+    {
+     "rank": 19,
+     "tied": true,
+     "team_raw": "California State L.A.",
+     "points": 135
+    },
+    {
+     "rank": 19,
+     "tied": true,
+     "team_raw": "Texas Woman’s",
+     "points": 135
+    },
+    {
+     "rank": 21,
+     "tied": false,
+     "team_raw": "Mary",
+     "points": 129
+    },
+    {
+     "rank": 22,
+     "tied": false,
+     "team_raw": "West Texas A&M",
+     "points": 121
+    },
+    {
+     "rank": 23,
+     "tied": false,
+     "team_raw": "Indiana, PA",
+     "points": 95
+    },
+    {
+     "rank": 24,
+     "tied": false,
+     "team_raw": "Maryville, MO",
+     "points": 88
+    },
+    {
+     "rank": 25,
+     "tied": false,
+     "team_raw": "Southern Connecticut State",
+     "points": 66
+    }
+   ],
+   "receiving_votes": [
+    {
+     "team_raw": "Missouri Southern State"
+    },
+    {
+     "team_raw": "Northwood",
+     "points": 58
+    },
+    {
+     "team_raw": "Miles",
+     "points": 49
+    },
+    {
+     "team_raw": "Central Washington",
+     "points": 45
+    },
+    {
+     "team_raw": "Ashland",
+     "points": 31
+    },
+    {
+     "team_raw": "Lane",
+     "points": 27
+    },
+    {
+     "team_raw": "Biola, CA",
+     "points": 17
+    },
+    {
+     "team_raw": "Virginia State",
+     "points": 13
+    },
+    {
+     "team_raw": "Florida Southern",
+     "points": 7
+    },
+    {
+     "team_raw": "Angelo State",
+     "points": 6
+    },
+    {
+     "team_raw": "UW-Parkside",
+     "points": 5
+    },
+    {
+     "team_raw": "Texas-Tyler",
+     "points": 4
+    }
+   ],
+   "notes": [
+    "week number from the file name prefix 03 (not printed in the source)",
+    "Missouri Southern State is listed as receiving votes with no points printed in the source (points omitted)",
+    "7 teams mentioned on only one ballot for a total of 36 combined points (not named in the source)",
+    "Biola receiving votes (17) per source; added 2026-12-01"
+   ]
   }
  ],
  "gaps": [
