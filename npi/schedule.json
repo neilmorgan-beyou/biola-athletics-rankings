@@ -18,6 +18,12 @@
    "weekly": ["2026-10-19", "2026-10-26"],
    "daily": ["2026-11-02", "2026-11-15"],
    "basis": "Manual p. 13: Oct. 19 first NPI publication, Oct. 26 second, Nov. 2-15 daily; selections Sun. Nov. 15."
+  },
+  "Men's Basketball": {
+   "ncaa_com": "https://www.ncaa.com/rankings/basketball-men/d2/npi-rankings",
+   "weekly": ["2027-02-08", "2027-02-15"],
+   "daily": ["2027-02-22", "2027-03-07"],
+   "basis": "Manual p. 13: Feb. 8 first NPI posting, Feb. 15 second, Feb. 22 third with daily postings until selection Sunday (Mar. 7; one line on p. 15 says 'Sunday, March 8', an apparent typo since Mar. 8 is a Monday)."
   }
  }
 }
