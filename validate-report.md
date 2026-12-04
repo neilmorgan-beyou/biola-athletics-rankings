@@ -1,8 +1,8 @@
-# Validation report (2026-12-01)
+# Validation report (2026-12-04)
 
 Result: **PASS**
 
 ## Notes
 
 - Verified games: 1948 (baseline 1948).
-- Ranking rows: 1337 (+1 vs baseline).
+- Ranking rows: 1337 (+0 vs baseline).
