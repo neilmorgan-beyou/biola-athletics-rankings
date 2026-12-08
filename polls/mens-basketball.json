@@ -151766,6 +151766,240 @@
      "points": 1
     }
    ]
+  },
+  {
+   "poll_id": "nabc-dii-2026-27-2026-12-08",
+   "poll": "NABC NCAA Division II Coaches' Poll",
+   "division": "NCAA DII",
+   "season": "2026-27",
+   "week": "Week 4",
+   "release_date": "2026-12-08",
+   "release_date_basis": "date printed in poll header",
+   "postseason_final": false,
+   "size": 25,
+   "complete": true,
+   "source_url": "https://campus.mst.edu/athleticsarchives/hoops/d2basketball/bbpoll.htm",
+   "confidence": "primary",
+   "source_note": "NABC poll as posted on Missouri S&T athletics' Division II basketball page (frame fr-bbpoll.htm), the NABC Division II poll administrator; headed 'NABC Coaches Poll (Tuesday, December 8, 2026 -- Regular Season Poll #4)', records through games of Sunday, Dec. 6. That page shows only the current poll; no per-release PDF was posted for 2026-27.",
+   "notes": [
+    "Read 2026-12-08. Biola not ranked or receiving votes. Dropped out: Oklahoma Baptist (12), Eastern New Mexico (14), Point Loma (18), Columbus State (23)."
+   ],
+   "teams": [
+    {
+     "rank": 1,
+     "tied": false,
+     "team_raw": "Gannon (Pa.)",
+     "points": 398,
+     "first_place_votes": 15
+    },
+    {
+     "rank": 2,
+     "tied": false,
+     "team_raw": "Cal State East Bay",
+     "points": 385
+    },
+    {
+     "rank": 3,
+     "tied": false,
+     "team_raw": "Washburn (Kan.)",
+     "points": 349
+    },
+    {
+     "rank": 4,
+     "tied": false,
+     "team_raw": "West Alabama",
+     "points": 345
+    },
+    {
+     "rank": 5,
+     "tied": false,
+     "team_raw": "Alabama Huntsville",
+     "points": 335
+    },
+    {
+     "rank": 6,
+     "tied": false,
+     "team_raw": "Nova Southeastern (Fla.)",
+     "points": 332,
+     "first_place_votes": 1
+    },
+    {
+     "rank": 7,
+     "tied": false,
+     "team_raw": "Walsh",
+     "points": 303
+    },
+    {
+     "rank": 8,
+     "tied": false,
+     "team_raw": "DBU (Texas)",
+     "points": 286
+    },
+    {
+     "rank": 9,
+     "tied": false,
+     "team_raw": "Lenoir-Rhyne (N.C.)",
+     "points": 277
+    },
+    {
+     "rank": 10,
+     "tied": false,
+     "team_raw": "Pittsburg State (Kan.)",
+     "points": 226
+    },
+    {
+     "rank": 11,
+     "tied": false,
+     "team_raw": "Colorado School of Mines",
+     "points": 223
+    },
+    {
+     "rank": 12,
+     "tied": false,
+     "team_raw": "St. Cloud State (Minn.)",
+     "points": 220
+    },
+    {
+     "rank": 13,
+     "tied": false,
+     "team_raw": "Lynn (Fla.)",
+     "points": 191
+    },
+    {
+     "rank": 14,
+     "tied": false,
+     "team_raw": "Missouri Western",
+     "points": 130
+    },
+    {
+     "rank": 15,
+     "tied": false,
+     "team_raw": "West Chester (Pa.)",
+     "points": 120
+    },
+    {
+     "rank": 16,
+     "tied": false,
+     "team_raw": "Virginia State",
+     "points": 119
+    },
+    {
+     "rank": 17,
+     "tied": false,
+     "team_raw": "Fairmont State (W.Va.)",
+     "points": 111
+    },
+    {
+     "rank": 18,
+     "tied": false,
+     "team_raw": "Saint Michael's (Vt.)",
+     "points": 103
+    },
+    {
+     "rank": 19,
+     "tied": false,
+     "team_raw": "West Texas A&M",
+     "points": 100
+    },
+    {
+     "rank": 20,
+     "tied": false,
+     "team_raw": "West Liberty (W.Va.)",
+     "points": 78
+    },
+    {
+     "rank": 21,
+     "tied": false,
+     "team_raw": "Glenville State (W.Va.)",
+     "points": 76
+    },
+    {
+     "rank": 22,
+     "tied": false,
+     "team_raw": "Trevecca Nazarene (Tenn.)",
+     "points": 68
+    },
+    {
+     "rank": 23,
+     "tied": false,
+     "team_raw": "South Dakota Mines",
+     "points": 66
+    },
+    {
+     "rank": 24,
+     "tied": false,
+     "team_raw": "Hillsdale (Mich.)",
+     "points": 65
+    },
+    {
+     "rank": 25,
+     "tied": false,
+     "team_raw": "Kentucky Wesleyan",
+     "points": 63
+    }
+   ],
+   "receiving_votes": [
+    {
+     "team_raw": "Eastern New Mexico",
+     "points": 55
+    },
+    {
+     "team_raw": "Ouachita Baptist (Ark.)",
+     "points": 36
+    },
+    {
+     "team_raw": "Cal Poly Pomona",
+     "points": 35
+    },
+    {
+     "team_raw": "Flagler (Fla.)",
+     "points": 27
+    },
+    {
+     "team_raw": "Assumption (Mass.)",
+     "points": 18
+    },
+    {
+     "team_raw": "Western New Mexico",
+     "points": 18
+    },
+    {
+     "team_raw": "Minnesota Duluth",
+     "points": 10
+    },
+    {
+     "team_raw": "Caldwell (N.J.)",
+     "points": 9
+    },
+    {
+     "team_raw": "Point Loma (Calif.)",
+     "points": 7
+    },
+    {
+     "team_raw": "Southwest Minnesota State",
+     "points": 6
+    },
+    {
+     "team_raw": "Rollins (Fla.)",
+     "points": 5
+    },
+    {
+     "team_raw": "Augusta (Ga.)",
+     "points": 2
+    },
+    {
+     "team_raw": "Catawba (N.C.)",
+     "points": 2
+    },
+    {
+     "team_raw": "Adams State (Colo.)",
+     "points": 1
+    },
+    {
+     "team_raw": "Tusculum (Tenn.)",
+     "points": 1
+    }
+   ]
   }
  ],
  "gaps": [

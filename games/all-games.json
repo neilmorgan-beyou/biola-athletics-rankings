@@ -192766,6 +192766,21 @@
    "source_url": "https://athletics.biola.edu/sports/mens-basketball/schedule/2026-27"
   },
   {
+   "game_id": "mbb-2026-12-07-1",
+   "sport": "Men's Basketball",
+   "season": "2026-27",
+   "date": "2026-12-07",
+   "opponent_raw": "Hawaii Pacific",
+   "opponent_as_listed": "Hawaii Pacific",
+   "location": "Away",
+   "result": "L",
+   "score": "68-69",
+   "event": null,
+   "postseason": false,
+   "exhibition": false,
+   "source_url": "https://athletics.biola.edu/sports/mens-basketball/schedule/2026-27"
+  },
+  {
    "game_id": "wbb-2025-10-31-1",
    "sport": "Women's Basketball",
    "season": "2025-26",
@@ -193375,6 +193390,21 @@
    "location": "Away",
    "result": "W",
    "score": "71-53",
+   "event": null,
+   "postseason": false,
+   "exhibition": false,
+   "source_url": "https://athletics.biola.edu/sports/womens-basketball/schedule/2026-27"
+  },
+  {
+   "game_id": "wbb-2026-12-07-1",
+   "sport": "Women's Basketball",
+   "season": "2026-27",
+   "date": "2026-12-07",
+   "opponent_raw": "Hawaii Pacific",
+   "opponent_as_listed": "Hawaii Pacific",
+   "location": "Away",
+   "result": "W",
+   "score": "65-54",
    "event": null,
    "postseason": false,
    "exhibition": false,
