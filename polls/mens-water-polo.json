@@ -13687,7 +13687,149 @@
    }
   ],
   "notes": "CWPA/ACWPC varsity national poll (mixed NCAA divisions). Division III Top 10 and conference Top 5 polls in the same post are separate polls and not included. Ranks 20 (T): Harvard and Saint Mary's (Calif.), 5 points each."
- }
+ },
+  {
+   "poll_id": "cwpa-m-2026-week15-final",
+   "poll": "CWPA Men's Varsity National Top 20",
+   "division": "mixed",
+   "season": "2026",
+   "week": "Week 15/Final",
+   "release_date": "2026-12-09",
+   "postseason_final": true,
+   "size": 20,
+   "complete": true,
+   "source_url": "https://collegiatewaterpolo.org/polls/2026-mens-varsity-polls-week-15-december-9-final/",
+   "confidence": "primary",
+   "teams": [
+    {
+     "rank": 1,
+     "tied": false,
+     "team_raw": "University of California-Los Angeles",
+     "points": 100
+    },
+    {
+     "rank": 2,
+     "tied": false,
+     "team_raw": "University of California",
+     "points": 95
+    },
+    {
+     "rank": 3,
+     "tied": false,
+     "team_raw": "Stanford University",
+     "points": 90
+    },
+    {
+     "rank": 4,
+     "tied": false,
+     "team_raw": "University of Southern California",
+     "points": 82
+    },
+    {
+     "rank": 5,
+     "tied": false,
+     "team_raw": "Princeton University",
+     "points": 80
+    },
+    {
+     "rank": 6,
+     "tied": false,
+     "team_raw": "Fordham University",
+     "points": 77
+    },
+    {
+     "rank": 7,
+     "tied": true,
+     "team_raw": "Loyola Marymount University",
+     "points": 69
+    },
+    {
+     "rank": 7,
+     "tied": true,
+     "team_raw": "Long Beach State University",
+     "points": 69
+    },
+    {
+     "rank": 9,
+     "tied": false,
+     "team_raw": "University of California-Davis",
+     "points": 60
+    },
+    {
+     "rank": 10,
+     "tied": false,
+     "team_raw": "University of California-San Diego",
+     "points": 55
+    },
+    {
+     "rank": 11,
+     "tied": false,
+     "team_raw": "University of California-Santa Barbara",
+     "points": 49
+    },
+    {
+     "rank": 12,
+     "tied": false,
+     "team_raw": "California Baptist University",
+     "points": 45
+    },
+    {
+     "rank": 13,
+     "tied": false,
+     "team_raw": "University of California-Irvine",
+     "points": 42
+    },
+    {
+     "rank": 14,
+     "tied": false,
+     "team_raw": "Santa Clara University",
+     "points": 32
+    },
+    {
+     "rank": 15,
+     "tied": true,
+     "team_raw": "University of the Pacific",
+     "points": 28
+    },
+    {
+     "rank": 15,
+     "tied": true,
+     "team_raw": "San Jose State University",
+     "points": 28
+    },
+    {
+     "rank": 17,
+     "tied": true,
+     "team_raw": "Pepperdine University",
+     "points": 18
+    },
+    {
+     "rank": 17,
+     "tied": true,
+     "team_raw": "United States Naval Academy",
+     "points": 18
+    },
+    {
+     "rank": 19,
+     "tied": false,
+     "team_raw": "Brown University",
+     "points": 9
+    },
+    {
+     "rank": 20,
+     "tied": false,
+     "team_raw": "Saint Mary’s College (Calif.)",
+     "points": 6
+    }
+   ],
+   "receiving_votes": [
+    {
+     "team_raw": "Harvard University",
+     "points": 4
+    }
+   ],
+   "notes": "CWPA/ACWPC varsity national poll (mixed NCAA divisions), final poll after the NCAA championship. Division III Top 10 and conference Top 5 polls in the same post are separate polls and not included. Ties: 7 (LMU, Long Beach State, 69), 15 (Pacific, San Jose State, 28), 17 (Pepperdine, Navy, 18)."
+  }
  ],
  "gaps": [
   "None within 2021-2026 as published. CWPA posts no poll between the preseason and the Week 1 poll (e.g., 2024: Aug 21 preseason, then Sep 11 Week 1) — that is the release schedule, not a missing poll.",
