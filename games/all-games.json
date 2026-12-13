@@ -192781,6 +192781,21 @@
    "source_url": "https://athletics.biola.edu/sports/mens-basketball/schedule/2026-27"
   },
   {
+   "game_id": "mbb-2026-12-12-1",
+   "sport": "Men's Basketball",
+   "season": "2026-27",
+   "date": "2026-12-12",
+   "opponent_raw": "Point Loma",
+   "opponent_as_listed": "Point Loma",
+   "location": "Home",
+   "result": "L",
+   "score": "61-74",
+   "event": null,
+   "postseason": false,
+   "exhibition": false,
+   "source_url": "https://athletics.biola.edu/sports/mens-basketball/schedule/2026-27"
+  },
+  {
    "game_id": "wbb-2025-10-31-1",
    "sport": "Women's Basketball",
    "season": "2025-26",
@@ -193405,6 +193420,21 @@
    "location": "Away",
    "result": "W",
    "score": "65-54",
+   "event": null,
+   "postseason": false,
+   "exhibition": false,
+   "source_url": "https://athletics.biola.edu/sports/womens-basketball/schedule/2026-27"
+  },
+  {
+   "game_id": "wbb-2026-12-12-1",
+   "sport": "Women's Basketball",
+   "season": "2026-27",
+   "date": "2026-12-12",
+   "opponent_raw": "Point Loma",
+   "opponent_as_listed": "Point Loma",
+   "location": "Home",
+   "result": "W",
+   "score": "78-50",
    "event": null,
    "postseason": false,
    "exhibition": false,
