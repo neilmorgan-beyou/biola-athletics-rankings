@@ -185533,6 +185533,221 @@
     "One ballot missing (James Rice, Benedict), per source",
     "Biola receiving votes (38) per source, printed 'Biola, CA (9-1)'; added 2026-12-09"
    ]
+  },
+  {
+   "poll_id": "wbca-dii-2026-27-2026-12-15",
+   "poll": "WBCA NCAA Division II Coaches' Top 25 Poll",
+   "division": "NCAA DII",
+   "season": "2026-27",
+   "week": "Week 5",
+   "release_date": "2026-12-15",
+   "release_date_basis": "date printed in poll document",
+   "postseason_final": false,
+   "size": 25,
+   "complete": true,
+   "source_url": "https://wbca.org/wp-content/uploads/2026/12/05-121526-d2-poll.pdf",
+   "confidence": "primary",
+   "teams": [
+    {
+     "rank": 1,
+     "tied": false,
+     "team_raw": "Grand Valley State",
+     "points": 569,
+     "first_place_votes": 22
+    },
+    {
+     "rank": 2,
+     "tied": false,
+     "team_raw": "Colorado Mesa",
+     "points": 533,
+     "first_place_votes": 1
+    },
+    {
+     "rank": 3,
+     "tied": false,
+     "team_raw": "Cal Poly Pomona",
+     "points": 518
+    },
+    {
+     "rank": 4,
+     "tied": false,
+     "team_raw": "Minnesota Duluth",
+     "points": 499
+    },
+    {
+     "rank": 5,
+     "tied": false,
+     "team_raw": "Winston-Salem State",
+     "points": 483
+    },
+    {
+     "rank": 6,
+     "tied": false,
+     "team_raw": "Fort Hays State",
+     "points": 473
+    },
+    {
+     "rank": 7,
+     "tied": false,
+     "team_raw": "Fairmont State",
+     "points": 438
+    },
+    {
+     "rank": 8,
+     "tied": false,
+     "team_raw": "Lenoir-Rhyne",
+     "points": 386
+    },
+    {
+     "rank": 9,
+     "tied": false,
+     "team_raw": "Carson-Newman",
+     "points": 380
+    },
+    {
+     "rank": 10,
+     "tied": false,
+     "team_raw": "California State L.A.",
+     "points": 339
+    },
+    {
+     "rank": 11,
+     "tied": false,
+     "team_raw": "Gannon",
+     "points": 321
+    },
+    {
+     "rank": 12,
+     "tied": false,
+     "team_raw": "Maryville, MO",
+     "points": 284
+    },
+    {
+     "rank": 13,
+     "tied": false,
+     "team_raw": "Western Washington",
+     "points": 270
+    },
+    {
+     "rank": 14,
+     "tied": false,
+     "team_raw": "Bentley",
+     "points": 255
+    },
+    {
+     "rank": 15,
+     "tied": false,
+     "team_raw": "Southern Connecticut State",
+     "points": 211
+    },
+    {
+     "rank": 16,
+     "tied": false,
+     "team_raw": "Augusta",
+     "points": 209
+    },
+    {
+     "rank": 17,
+     "tied": false,
+     "team_raw": "Texas Woman’s",
+     "points": 204
+    },
+    {
+     "rank": 18,
+     "tied": false,
+     "team_raw": "Mary",
+     "points": 189
+    },
+    {
+     "rank": 19,
+     "tied": false,
+     "team_raw": "Missouri Southern State",
+     "points": 141
+    },
+    {
+     "rank": 20,
+     "tied": false,
+     "team_raw": "West Texas A&M",
+     "points": 134
+    },
+    {
+     "rank": 21,
+     "tied": false,
+     "team_raw": "Union, TN",
+     "points": 80
+    },
+    {
+     "rank": 22,
+     "tied": false,
+     "team_raw": "Tampa",
+     "points": 75
+    },
+    {
+     "rank": 23,
+     "tied": false,
+     "team_raw": "Embry-Riddle",
+     "points": 70
+    },
+    {
+     "rank": 24,
+     "tied": false,
+     "team_raw": "Columbus State",
+     "points": 60
+    },
+    {
+     "rank": 25,
+     "tied": false,
+     "team_raw": "Indiana, PA",
+     "points": 48
+    }
+   ],
+   "receiving_votes": [
+    {
+     "team_raw": "Felician",
+     "points": 46
+    },
+    {
+     "team_raw": "Miles",
+     "points": 46
+    },
+    {
+     "team_raw": "Biola, CA",
+     "points": 44
+    },
+    {
+     "team_raw": "Middle Georgia",
+     "points": 39
+    },
+    {
+     "team_raw": "Alaska Anchorage",
+     "points": 22
+    },
+    {
+     "team_raw": "Northwood",
+     "points": 22
+    },
+    {
+     "team_raw": "Virginia State",
+     "points": 10
+    },
+    {
+     "team_raw": "Florida Southern",
+     "points": 9
+    },
+    {
+     "team_raw": "Alabama-Huntsville",
+     "points": 7
+    },
+    {
+     "team_raw": "Central Washington",
+     "points": 6
+    }
+   ],
+   "notes": [
+    "week number from the file name prefix 05 (not printed in the source)",
+    "5 teams mentioned on only one ballot for a total of 35 combined points (not named in the source)",
+    "Biola receiving votes (44) per source, printed 'Biola, CA (11-1)'; added 2026-12-16"
+   ]
   }
  ],
  "gaps": [
